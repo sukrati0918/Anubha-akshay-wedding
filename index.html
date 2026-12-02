@@ -702,6 +702,43 @@ animation:none!important;
 transition:none!important;
 }
 }
+ 
+/* FORCE MUSIC BUTTON NORMAL ON MOBILE */
+
+@media screen and (max-width: 600px) {
+
+  body button#musicToggle.music-button {
+    position: fixed !important;
+
+    display: block !important;
+    width: fit-content !important;
+    min-width: unset !important;
+    max-width: 150px !important;
+
+    height: 38px !important;
+    min-height: 0 !important;
+    max-height: 38px !important;
+
+    top: auto !important;
+    bottom: 15px !important;
+    right: 15px !important;
+    left: auto !important;
+
+    padding: 8px 12px !important;
+    margin: 0 !important;
+
+    font-size: 12px !important;
+    line-height: 20px !important;
+    white-space: nowrap !important;
+    writing-mode: horizontal-tb !important;
+    transform: none !important;
+
+    border-radius: 25px !important;
+    z-index: 999999 !important;
+  }
+
+}
+
 </style>
 </head>
 

@@ -1,0 +1,1825 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anubha & Akshay | Wedding Invitation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--cream:#fffaf0;
+--light:#fffdf8;
+--maroon:#762b35;
+--dark:#541d27;
+--gold:#b58a43;
+--text:#59443b;
+}
+html{scroll-behavior:smooth}
+
+body{
+background:var(--cream);
+color:var(--text);
+font-family:"Cormorant Garamond",serif;
+overflow-x:hidden;
+}
+
+
+/* MOBILE MUSIC BUTTON FIX */
+
+@media (max-width:600px){
+
+  .music-button{
+    position:fixed !important;
+
+    top:auto !important;
+    left:auto !important;
+    bottom:15px !important;
+    right:15px !important;
+
+    width:auto !important;
+    height:auto !important;
+    min-width:0 !important;
+    max-width:max-content !important;
+
+    display:inline-flex !important;
+    align-items:center;
+    justify-content:center;
+
+    padding:9px 14px !important;
+    font-size:12px !important;
+    line-height:1.4 !important;
+
+    white-space:nowrap;
+    border-radius:30px;
+    z-index:99999;
+  }
+
+}
+.hidden{display:none!important}
+
+/* FIRST PAGE */
+
+.hero{
+min-height:100vh;
+padding:35px 18px;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+overflow:hidden;
+background:
+radial-gradient(ellipse at top,#fffdf8,transparent 70%),
+linear-gradient(135deg,#fff9eb,#f5e8d5);
+}
+
+.invitation-card{
+position:relative;
+width:100%;
+max-width:650px;
+padding:55px 28px;
+text-align:center;
+background:rgba(255,253,248,.95);
+border:1px solid var(--gold);
+outline:5px solid rgba(181,138,67,.12);
+box-shadow:0 12px 40px rgba(88,49,31,.12);
+}
+
+.invitation-card:before,.invitation-card:after{
+content:"✧";
+position:absolute;
+color:var(--gold);
+font-size:30px;
+}
+
+.invitation-card:before{top:12px;left:15px}
+.invitation-card:after{bottom:12px;right:15px}
+
+.hero-decoration{
+position:absolute;
+color:var(--gold);
+opacity:.35;
+font-size:90px;
+}
+
+.decoration-one{top:8%;left:8%}
+.decoration-two{bottom:7%;right:8%}
+
+.divine-heading {
+  color: var(--maroon);
+  font-family: "Noto Serif Devanagari", serif;
+  font-size: 17px;
+  line-height: 1.9;
+  letter-spacing: 0;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.ornament{
+font-size:35px;
+color:var(--gold);
+margin:12px 0;
+}
+
+.inviting-family{
+color:var(--maroon);
+font-family:"Playfair Display",serif;
+font-size:23px;
+margin-bottom:20px;
+}
+
+.invitation-text{
+max-width:470px;
+margin:0 auto 18px;
+font-size:19px;
+line-height:1.5;
+}
+
+.Anubha,.Akshay{
+color:var(--maroon);
+font-family:"Great Vibes",cursive;
+font-weight:400;
+font-size:clamp(65px,12vw,100px);
+line-height:1.2;
+}
+
+.parents-name{
+font-size:17px;
+font-style:italic;
+margin-top:3px;
+}
+
+.with-text{
+font-family:"Great Vibes",cursive;
+font-size:35px;
+color:var(--gold);
+margin:12px 0 4px;
+}
+
+.couple-image{
+width:145px;
+height:145px;
+margin:25px auto 15px;
+border-radius:50%;
+border:3px solid var(--gold);
+overflow:hidden;
+background:#f4e6d5;
+}
+
+.couple-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.wedding-date{
+font-family:"Playfair Display",serif;
+font-size:23px;
+color:var(--maroon);
+margin-top:12px;
+letter-spacing:1px;
+}
+
+.wedding-location{
+font-size:17px;
+margin-top:5px;
+}
+
+.open-button,.action-button{
+margin-top:27px;
+padding:13px 30px;
+border:1px solid var(--gold);
+background:var(--maroon);
+color:white;
+font-family:"Playfair Display",serif;
+font-size:15px;
+letter-spacing:1px;
+cursor:pointer;
+transition:.3s;
+text-decoration:none;
+display:inline-block;
+}
+
+.open-button:hover,.action-button:hover{
+background:var(--dark);
+transform:translateY(-2px);
+}
+
+.open-button span{
+color:#f1d5a0;
+margin-left:5px;
+}
+
+/* COMMON SECTION */
+
+.page-section{
+padding:80px 20px;
+text-align:center;
+position:relative;
+}
+
+.section-small-title{
+color:var(--gold);
+font-family:"Playfair Display",serif;
+font-size:12px;
+letter-spacing:3px;
+margin-bottom:15px;
+}
+
+.section-title{
+color:var(--maroon);
+font-family:"Playfair Display",serif;
+font-size:clamp(27px,5vw,40px);
+font-weight:500;
+letter-spacing:2px;
+}
+
+.script-title{
+color:var(--gold);
+font-family:"Great Vibes",cursive;
+font-size:48px;
+margin-top:8px;
+}
+
+.ornamental-divider{
+color:var(--gold);
+font-size:28px;
+margin:20px 0;
+}
+
+/* SAVE THE DATE */
+
+.save-section{background:var(--light)}
+
+.scratch-instruction{
+font-size:19px;
+line-height:1.5;
+margin-bottom:25px;
+}
+
+.scratch-card{
+position:relative;
+max-width:470px;
+height:310px;
+margin:0 auto;
+border:1px solid var(--gold);
+background:#f8eedf;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(80,45,25,.13);
+}
+
+.scratch-reveal{
+position:absolute;
+inset:0;
+padding:25px 12px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+background:radial-gradient(circle at top,#fffaf0,transparent 65%),#f8eedf;
+}
+
+.reveal-heading{
+font-family:"Playfair Display",serif;
+font-size:14px;
+color:var(--gold);
+letter-spacing:3px;
+}
+
+.scratch-reveal h3{
+font-family:"Great Vibes",cursive;
+color:var(--maroon);
+font-size:48px;
+font-weight:400;
+margin:10px 0 3px;
+}
+
+.reveal-day{
+font-family:"Playfair Display",serif;
+font-size:17px;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:10px;
+margin:22px 0;
+}
+
+.countdown-item{
+width:78px;
+padding:11px 4px;
+background:var(--maroon);
+color:white;
+border-radius:3px;
+}
+
+.countdown-item span{
+display:block;
+font-family:"Playfair Display",serif;
+font-size:26px;
+}
+
+.countdown-item small{font-size:12px}
+
+.reveal-message{
+font-family:"Great Vibes",cursive;
+font-size:26px;
+color:var(--maroon);
+}
+
+#scratchCanvas{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+z-index:2;
+cursor:crosshair;
+touch-action:none;
+}
+
+/* EVENT SCHEDULE */
+
+.schedule-section{
+background:linear-gradient(135deg,#fffdf8,#f5eadc);
+}
+
+.schedule-date{
+font-family:"Playfair Display",serif;
+font-size:20px;
+color:var(--maroon);
+margin-top:15px;
+letter-spacing:1px;
+}
+
+.schedule-list{
+max-width:570px;
+margin:30px auto 0;
+display:grid;
+gap:15px;
+}
+
+.schedule-item{
+background:rgba(255,253,248,.9);
+border:1px solid var(--gold);
+padding:30px 20px;
+box-shadow:0 5px 18px #58311f12;
+}
+
+.schedule-item h3{
+font-family:"Great Vibes",cursive;
+font-size:43px;
+font-weight:400;
+color:var(--maroon);
+}
+
+.schedule-description{
+max-width:450px;
+margin:12px auto 20px;
+font-size:20px;
+line-height:1.6;
+}
+
+/* CEREMONY DETAILS */
+
+.event-detail-label{
+font-family:"Playfair Display",serif;
+font-size:12px;
+color:#92742d;
+letter-spacing:3px;
+margin-top:18px;
+}
+
+.event-detail-value{
+font-size:22px;
+color:var(--maroon);
+font-weight:600;
+}
+
+.ceremony-divider{
+width:100px;
+height:1px;
+background:var(--gold);
+margin:22px auto;
+}
+
+/* HALDI */
+
+.haldi-section{
+background:
+radial-gradient(circle at 15% 15%,#fff9b8 0,transparent 30%),
+radial-gradient(circle at 85% 80%,#b6d18b 0,transparent 35%),
+linear-gradient(135deg,#fff3a8,#e6efbd,#b9d49a);
+}
+
+.haldi-section .section-title{color:#66521d}
+.haldi-section .script-title{color:#8c7625}
+
+.celebration-card{
+max-width:570px;
+margin:30px auto;
+padding:40px 25px;
+background:rgba(255,255,239,.88);
+border:1px solid #b59a43;
+box-shadow:0 8px 25px #5b4b1718;
+position:relative;
+}
+
+.celebration-card:before,.celebration-card:after{
+content:"✿";
+position:absolute;
+color:#a68b35;
+font-size:24px;
+}
+
+.celebration-card:before{top:10px;left:14px}
+.celebration-card:after{bottom:10px;right:14px}
+
+.ceremony-name{
+font-family:"Great Vibes",cursive;
+color:var(--maroon);
+font-size:48px;
+font-weight:400;
+margin-bottom:12px;
+}
+
+.ceremony-description{
+max-width:430px;
+margin:auto;
+font-size:19px;
+line-height:1.6;
+}
+
+/* SANGEET */
+
+.sangeet-section{
+color:white;
+background:
+radial-gradient(circle at 15% 15%,#ffffff42,transparent 3%),
+radial-gradient(circle at 85% 25%,#ffdf8c66,transparent 4%),
+radial-gradient(circle at 45% 75%,#bba8ff44,transparent 4%),
+radial-gradient(ellipse at top,#51406e,#17142d 65%,#100e20);
+}
+
+.sangeet-section:before{
+content:"";
+position:absolute;
+inset:0;
+pointer-events:none;
+background:
+radial-gradient(circle at 20% 25%,#ffe5a455 0 2px,transparent 4px),
+radial-gradient(circle at 75% 40%,#fff1bd77 0 2px,transparent 5px),
+radial-gradient(circle at 45% 65%,#e5c6ff55 0 2px,transparent 5px);
+background-size:110px 110px;
+animation:glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+from{opacity:.35}
+to{opacity:1}
+}
+
+.sangeet-section .section-title{color:#ffe5a5}
+.sangeet-section .script-title{color:#f4c978}
+.sangeet-section .section-small-title{color:#f4d69b}
+
+.sangeet-section .celebration-card{
+background:rgba(255,255,255,.09);
+border-color:#e9c778;
+color:#fff8e9;
+backdrop-filter:blur(5px);
+}
+
+.sangeet-section .ceremony-name{color:#ffe3a3}
+.sangeet-section .ceremony-description{color:#fff8e9}
+.sangeet-section .event-detail-label{color:#f4d69b}
+.sangeet-section .event-detail-value{color:#fff0c8}
+.sangeet-section .ceremony-divider{background:#e9c778}
+.sangeet-section .sacred-footer-text{color:#f4c978}
+
+/* WEDDING */
+
+.wedding-section{
+background:
+radial-gradient(circle at top,#fff9e8,transparent 60%),
+linear-gradient(135deg,#fff8ed,#e9d3b5);
+}
+
+.wedding-section .celebration-card{background:#fffdf8}
+.wedding-section .ceremony-name{font-size:53px}
+
+.sacred-footer-text{
+font-family:"Great Vibes",cursive;
+font-size:32px;
+color:var(--maroon);
+margin-top:25px;
+}
+
+/* VENUE DETAILS */
+
+.details-section{background:#f5eadc}
+
+.event-card{
+max-width:470px;
+margin:auto;
+padding:40px 25px;
+background:var(--light);
+border:1px solid var(--gold);
+box-shadow:0 8px 25px #502d1917;
+}
+
+.event-label,.venue-label{
+font-family:"Playfair Display",serif;
+font-size:13px;
+letter-spacing:2px;
+color:var(--gold);
+}
+
+.event-card h3{
+font-family:"Great Vibes",cursive;
+color:var(--maroon);
+font-size:48px;
+font-weight:400;
+margin:15px 0;
+}
+
+.event-date{
+font-family:"Playfair Display",serif;
+font-size:18px;
+}
+
+.event-time{
+font-size:18px;
+margin-top:6px;
+}
+
+.event-divider{
+height:1px;
+max-width:200px;
+background:var(--gold);
+margin:25px auto;
+}
+
+.event-card h4{
+color:var(--maroon);
+font-family:"Playfair Display",serif;
+font-size:23px;
+margin:12px 0;
+}
+
+.venue-address{
+font-size:18px;
+line-height:1.6;
+}
+
+/* RSVP AND FOOTER */
+
+.rsvp-section{
+padding:75px 20px;
+text-align:center;
+background:var(--light);
+}
+
+.rsvp-heading{
+font-family:"Great Vibes",cursive;
+color:var(--maroon);
+font-size:48px;
+font-weight:400;
+}
+
+.rsvp-message{
+max-width:450px;
+margin:15px auto;
+font-size:19px;
+line-height:1.5;
+}
+
+.footer{
+text-align:center;
+padding:45px 20px;
+background:var(--dark);
+color:#fff7e9;
+}
+
+.footer-ornament{
+font-size:30px;
+color:var(--gold);
+}
+
+.footer h2{
+font-family:"Great Vibes",cursive;
+font-size:45px;
+font-weight:400;
+margin:10px 0;
+}
+
+.footer-date{
+color:#e8c994;
+letter-spacing:3px;
+margin-top:10px;
+}
+
+.footer-note{
+font-size:13px;
+margin-top:25px;
+opacity:.8;
+}
+
+/* ROSE PETALS */
+
+#petal-container{
+position:fixed;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+z-index:50;
+}
+
+.petal{
+position:absolute;
+top:-40px;
+width:18px;
+height:25px;
+border-radius:2px 90% 2px 90%;
+opacity:.8;
+animation:petalFall linear forwards;
+filter:drop-shadow(0 2px 2px #641e2820);
+}
+
+@keyframes petalFall{
+0%{transform:translate3d(0,-40px,0) rotate(0);opacity:0}
+10%{opacity:.8}
+50%{transform:translate3d(65px,50vh,0) rotate(180deg)}
+100%{transform:translate3d(-45px,110vh,0) rotate(360deg);opacity:.1}
+}
+
+.petal.small{width:12px;height:17px}
+.petal.large{width:23px;height:31px}
+
+/* MOBILE */
+
+@media(max-width:600px){
+.hero{padding:20px 12px}
+.invitation-card{padding:48px 17px}
+.divine-heading{font-size:16px}
+.invitation-text{font-size:17px}
+.parents-name{font-size:15px}
+.couple-image{width:120px;height:120px}
+
+.page-section,.details-section,.rsvp-section{
+padding:60px 15px;
+}
+
+.countdown{gap:6px}
+.countdown-item{width:68px;padding:10px 3px}
+.countdown-item span{font-size:23px}
+
+.scratch-card{height:290px}
+.scratch-reveal h3{font-size:40px}
+
+.celebration-card{padding:38px 20px}
+
+.music-button{
+top:10px;
+right:10px;
+font-size:12px;
+padding:8px 12px;
+}
+
+.schedule-item h3{font-size:38px}
+.ceremony-name{font-size:42px}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{
+scroll-behavior:auto!important;
+animation:none!important;
+transition:none!important;
+}
+}
+ 
+/* FORCE MUSIC BUTTON NORMAL ON MOBILE */
+
+@media screen and (max-width: 600px) {
+
+  body button#musicToggle.music-button {
+    position: fixed !important;
+
+    display: block !important;
+    width: fit-content !important;
+    min-width: unset !important;
+    max-width: 150px !important;
+
+    height: 38px !important;
+    min-height: 0 !important;
+    max-height: 38px !important;
+
+    top: auto !important;
+    bottom: 15px !important;
+    right: 15px !important;
+    left: auto !important;
+
+    padding: 8px 12px !important;
+    margin: 0 !important;
+
+    font-size: 12px !important;
+    line-height: 20px !important;
+    white-space: nowrap !important;
+    writing-mode: horizontal-tb !important;
+    transform: none !important;
+
+    border-radius: 25px !important;
+    z-index: 999999 !important;
+  }
+
+}
+ @media print {
+
+  .divine-heading {
+    display: block !important;
+    visibility: visible !important;
+    color: #762b35 !important;
+    font-family: "Noto Serif Devanagari", serif !important;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+    text-align: center !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .hero {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .invitation-card {
+    height: auto !important;
+    overflow: visible !important;
+  }
+}
+.aa-logo {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #b8860b !important;
+    margin: 15px auto !important;
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+.ganesha-blessing {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #8b5e16 !important;
+    text-align: center !important;
+    font-size: 16px !important;
+    margin: 12px auto !important;
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+/* RING CEREMONY, BINDAYAK & MAYRA, WEDDING HEADINGS */
+
+.sangeet-section .celebration-card .ceremony-name,
+.BINDAYAK-MAYRA-section .ceremony-name,
+.wedding-section .celebration-card .ceremony-name {
+    font-family: "Playfair Display", serif !important;
+    font-size: clamp(23px, 5vw, 32px) !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+}
+
+/* Wedding heading slightly smaller */
+.wedding-section .celebration-card .ceremony-name {
+    font-size: clamp(21px, 4.5vw, 28px) !important;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .sangeet-section .celebration-card .ceremony-name,
+    .BINDAYAK-MAYRA-section .ceremony-name,
+    .wedding-section .celebration-card .ceremony-name {
+        font-size: 23px !important;
+        line-height: 1.4 !important;
+        letter-spacing: 0.5px;
+    }
+}
+
+/* BINDAYAK & MAYRA HEADING FIX */
+
+.bindayak-mayra-section .ceremony-name {
+    font-family: "Playfair Display", serif !important;
+    font-size: 25px !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+    line-height: 1.4 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase;
+    color: var(--maroon) !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .bindayak-mayra-section .ceremony-name {
+        font-size: 21px !important;
+        letter-spacing: 0.5px !important;
+    }
+}
+/* WARDROBE INSPIRATION - SEPARATE PAGE */
+
+.wardrobe-section {
+    background:
+        radial-gradient(circle at top, #fffdf4, transparent 60%),
+        linear-gradient(135deg, #fff8ed, #f1dfc8);
+    padding: 80px 20px;
+}
+
+.wardrobe-title {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 5vw, 38px);
+    font-weight: 600;
+    color: var(--maroon);
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.wardrobe-card {
+    background: rgba(255,253,248,.95);
+    max-width: 570px;
+}
+
+.wardrobe-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 21px;
+    line-height: 1.5;
+    color: var(--maroon);
+}
+
+.wardrobe-item strong {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.wardrobe-item span {
+    font-size: 22px;
+}
+
+@media(max-width:600px) {
+    .wardrobe-section {
+        padding: 60px 15px;
+    }
+
+    .wardrobe-item strong {
+        font-size: 16px;
+    }
+
+    .wardrobe-item span {
+        font-size: 19px;
+    }
+}
+
+/* FAMILY PAGE */
+
+.family-section {
+    background: linear-gradient(135deg, #fffaf0, #f2e5d3);
+    padding: 70px 25px;
+}
+
+.family-main-title {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: var(--maroon);
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.family-subtitle {
+    font-family: "Great Vibes", cursive;
+    font-size: 42px;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.families-container {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.family-column {
+    width: 48%;
+    padding: 25px 20px;
+    background: rgba(255,255,255,.75);
+    border: 1px solid var(--gold);
+    box-shadow: 0 5px 18px #58311f12;
+}
+
+.paternal-family {
+    text-align: left;
+}
+
+.maternal-family {
+    text-align: left;
+}
+
+.family-column h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--maroon);
+    font-size: 19px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.family-column p {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--text);
+    font-size: 21px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+@media(max-width:600px) {
+    .families-container {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .family-column {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .family-main-title {
+        font-size: 25px;
+    }
+
+    .family-subtitle {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+}
+
+/* ASSISTANCE PAGE */
+
+.assistance-section {
+    background: linear-gradient(135deg, #f5eadc, #fffdf8);
+    padding: 80px 20px;
+}
+
+.assistance-card {
+    max-width: 520px;
+    margin: 30px auto 0;
+    padding: 40px 25px;
+    background: rgba(255,253,248,.95);
+    border: 1px solid var(--gold);
+    box-shadow: 0 8px 25px #502d1917;
+}
+
+.assistance-title {
+    font-family: "Playfair Display", serif;
+    color: var(--maroon);
+    font-size: 28px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.assistance-list {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.assistance-list p {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--text);
+    font-size: 23px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="petal-container"></div>
+
+<button class="music-button" id="musicToggle">♫ Play Music</button>
+
+<audio id="backgroundMusic" loop preload="auto">
+  <source src="wedding music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1: INVITATION -->
+
+<header class="hero">
+
+<div class="hero-decoration decoration-one">✧</div>
+<div class="hero-decoration decoration-two">❀</div>
+
+<div class="invitation-card">
+
+ <div class="divine-heading">
+  ॥ श्री महावीराय नमः ॥
+  <br><br>
+  मंगलं भगवान् अर्हम्, मंगलं भगवान् जिनः,
+  <br>
+  मंगलं प्रथमाचार्यो, मंगलं वृषभाद्यो॥
+  <br>
+  आत्मधर्मोऽस्तु मंगलम्, विश्वधर्मोऽस्तु मंगलम्,
+  <br>
+  शुद्धधर्मोऽस्तु मंगलम्॥
+  <br>
+  मंगलम्, मंगलम्, मंगलम्॥
+</div>
+<!-- AA MONOGRAM LOGO -->
+
+<div class="aa-logo">
+    <span>AA</span>
+</div>
+
+<p class="ganesha-blessing">
+    With Divine Blessings of Lord Ganesha
+</p>
+
+<div class="ornament">❀ ✧ ❀</div>
+
+<p class="inviting-family">
+Late Smt. Phoolwati Jain & Sh. Nemi Chand Jain
+</p>
+
+<p class="invitation-text">
+Cordially invite you to grace the auspicious occasion
+of the wedding of their beloved granddaughter
+</p>
+<h1 class="Anubha">Anubha</h1>
+
+<p class="parents-name">
+(D/o Smt. Meenu Jain & Sh. Sukesh Jain)
+</p>
+
+<p class="with-text">With</p>
+
+<h1 class="Akshay">Akshay</h1>
+
+<p class="parents-name">
+(S/o Smt. Usha Jain & Sh. Anil Jain)
+</p>
+
+<div class="couple-image">
+  <img src="couple.gif" alt="Anubha and Akshay">
+</div>
+
+<p class="wedding-date">03 January 2027</p>
+<p class="wedding-location">Jaipur, Rajasthan</p>
+
+<button class="open-button" id="openInvitation">
+OPEN INVITATION <span>♡</span>
+</button>
+
+</div>
+</header>
+
+
+<!-- INVITATION PAGES -->
+
+<main id="invitation" class="hidden">
+
+<!-- PAGE 2: SAVE THE DATE -->
+
+<section class="page-section save-section">
+
+<p class="section-small-title">A BEAUTIFUL JOURNEY BEGINS</p>
+
+<h2 class="section-title">SAVE THE DATE</h2>
+
+<h3 class="script-title">Our Special Day</h3>
+
+<div class="ornamental-divider">✧ ❀ ✧</div>
+
+<p class="scratch-instruction">
+A little surprise awaits you!<br>
+Scratch the golden card below to reveal our wedding date.
+</p>
+
+<div class="scratch-card" id="scratchCard">
+
+<div class="scratch-reveal">
+<p class="reveal-heading">THE WEDDING DAY</p>
+<h3>03 January 2027</h3>
+<p class="reveal-day">Sunday | 8:15 PM onwards</p>
+
+<div class="countdown">
+<div class="countdown-item">
+<span id="days">00</span>
+<small>Days</small>
+</div>
+<div class="countdown-item">
+<span id="hours">00</span>
+<small>Hours</small>
+</div>
+<div class="countdown-item">
+<span id="minutes">00</span>
+<small>Minutes</small>
+</div>
+</div>
+
+<p class="reveal-message">
+Join us as we celebrate our wedding festivities in jaipur!
+</p>
+</div>
+
+<canvas id="scratchCanvas" aria-label="Scratch to reveal the wedding date"></canvas>
+</div>
+</section>
+
+
+<!-- PAGE 3: HALDI -->
+
+<section class="page-section haldi-section">
+
+<p class="section-small-title">CELEBRATING LOVE & TOGETHERNESS</p>
+
+<h2 class="section-title">Sacred Celebrations</h2>
+
+ 
+
+<p class="schedule-date">Saturday, 02nd January 2027 | Jaipur</p>
+
+<div class="ornamental-divider">❀ ✧ ❀</div>
+
+<div class="celebration-card">
+
+<h3 class="ceremony-name">Haldi Ceremony</h3>
+
+<p class="ceremony-description">
+    <span class="turmeric-glow">#Turmeric Glow</span>
+    <br>
+    Filled with auspicious blessings, love, laughter,
+    vibrant colours and pure turmeric and hina joy.
+</p>
+
+
+<div class="ceremony-divider"></div>
+
+<p class="event-detail-label">DATE</p>
+<p class="event-detail-value">SATURDAY, 02nd JANUARY 2027</p>
+
+<p class="event-detail-label">TIME</p>
+<p class="event-detail-value">12:15 PM onwards</p>
+
+<p class="event-detail-label">VENUE</p>
+<p class="event-detail-value">Harika Bagh Resort, Jaipur</p>
+
+</div>
+
+<p class="sacred-footer-text">Let the celebrations begin!</p>
+</section>
+
+
+<!-- PAGE 4: RING CEREMONY -->
+
+<section class="page-section sangeet-section">
+
+<div class="ornamental-divider">✧ ♫ ✧</div>
+
+<div class="celebration-card">
+
+<h3 class="ceremony-name">Ring Ceremony</h3>
+<p class="ceremony-description">
+    <span class="glitz-groove">#Glitz & Groove</span>
+    <br>
+ 
+
+<div class="ceremony-divider"></div>
+
+<p class="event-detail-label">DATE</p>
+<p class="event-detail-value">Saturday, 02nd January 2027</p>
+
+<p class="event-detail-label">TIME</p>
+<p class="event-detail-value">7:15 PM onwards</p>
+
+<p class="event-detail-label">VENUE</p>
+<p class="event-detail-value">Harika Bagh Resort, Jaipur</p>
+
+
+</div>
+
+</section>
+
+<!-- PAGE 5: BINDAYAK & MAYRA -->
+
+<section class="page-section bindayak-mayra-section">
+
+<div class="ornamental-divider">✧ ♫ ✧</div>
+
+<div class="celebration-card">
+
+<h3 class="ceremony-name">BINDAYAK & MAYRA</h3>
+ <p class="ceremony-description">
+    <span class="Nanihal-sneh">#Nanihal Sneh</span>
+    <br>
+<div class="ceremony-divider"></div>
+
+<p class="event-detail-label">DATE</p>
+<p class="event-detail-value">Sunday, 03rd January 2027</p>
+
+<p class="event-detail-label">TIME</p>
+<p class="event-detail-value">9:15AM & 11:15AM onwards</p>
+
+<p class="event-detail-label">VENUE</p>
+<p class="event-detail-value">Harika Bagh Resort, Jaipur</p>
+
+
+</div>
+
+</section>
+<!-- PAGE 6: WEDDING,RECEPTION & CELEBRATION -->
+
+<section class="page-section wedding-section">
+
+<p class="section-small-title">THE DAY WE SAY FOREVER</p>
+
+<h2 class="section-title">THE WEDDING</h2>
+
+<h3 class="script-title">Two Hearts, One Beautiful Journey</h3>
+
+<div class="ornamental-divider">❀ ✧ ❀</div>
+
+<div class="celebration-card">
+
+
+<h3 class="ceremony-name">
+WEDDING, RECEPTION & CELEBRATION
+</h3>
+
+<h4 class="ceremony-hashtag">#SHAGNA DI SHAAM</h3>
+
+<p class="ceremony-description">
+With the blessings of our families and the love of our dear ones,
+we invite you to witness the beginning of our forever.
+</p>
+
+<div class="ceremony-divider"></div>
+
+<p class="event-detail-value">Anubha & Akshay</p>
+
+
+
+<p class="event-detail-label">BAND BAJA BARAT</p>
+<p class="event-detail-value">07:15 PM onwards</p>
+
+
+<p class="event-detail-label">SAAT VACHAN </p>
+<p class="event-detail-value">Midnight 12:15 PM onwards (Taaron ki chhaon mein) </p>
+
+<p class="event-detail-label">DATE</p>
+<p class="event-detail-value">Sunday, 03rd January 2027</p>
+
+<p class="event-detail-label">VENUE</p>
+<p class="event-detail-value">Harika Bagh Resort, Jaipur</p>
+</div>
+
+</section>
+<!-- PAGE 6: WARDROBE INSPIRATION -->
+
+<section class="page-section wardrobe-section">
+
+    <p class="section-small-title">DRESS UP FOR THE CELEBRATIONS</p>
+
+    <div class="ornamental-divider">✧ ❀ ✧</div>
+
+    <h2 class="wardrobe-title">WARDROBE INSPIRATION</h2>
+
+    <div class="celebration-card wardrobe-card">
+
+        <p class="wardrobe-item">
+            <strong>1. HALDI & MEHANDI</strong>
+            <span>Royal Shades of Pink & Blue (Pastel)</span>
+        </p>
+
+        <div class="ceremony-divider"></div>
+
+        <p class="wardrobe-item">
+            <strong>2. RING CEREMONY</strong>
+            <span>Glitter & Glam</span>
+        </p>
+
+        <div class="ceremony-divider"></div>
+
+        <p class="wardrobe-item">
+            <strong>3. BINDAYAK & MAYRA</strong>
+            <span>Red & White (Bhandej)</span>
+        </p>
+
+        <div class="ceremony-divider"></div>
+
+        <p class="wardrobe-item">
+            <strong>4. BARAAT & SAAT VACHAN</strong>
+            <span>Elegant & Traditional</span>
+        </p>
+
+    </div>
+
+    <p class="sacred-footer-text">Dress with Love & Celebrate with Joy!</p>
+<h3 class="sacred-footer-text">Anubha & Akshay</h3>
+</section>
+
+</section>
+<!-- PAGE: WITH LOVE AND BLESSINGS -->
+
+<section class="page-section family-section">
+
+    <div class="ornamental-divider">✧ ❀ ✧</div>
+
+    <h2 class="family-main-title">WITH LOVE AND BLESSINGS</h2>
+
+    <h3 class="family-subtitle">The Families</h3>
+
+    <div class="families-container">
+
+        <!-- PATERNAL FAMILY - LEFT -->
+
+        <div class="family-column paternal-family">
+
+            <h3>PATERNAL FAMILY</h3>
+
+            <p>Mukesh - Preeti</p>
+            <p>Rakesh - Anita</p>
+            <p>Mudit - Sukrati</p>
+            <p>Garvit, Samyak</p>
+
+        </div>
+
+        <!-- MATERNAL FAMILY - RIGHT -->
+
+        <div class="family-column maternal-family">
+
+            <h3>MATERNAL FAMILY</h3>
+
+            <p>Smt. Vimla Devi Sogani</p>
+            <p>Narendra - Meenu</p>
+            <p>Naveen - Neetu</p>
+            <p>Aadish, Divyanshi</p>
+
+        </div>
+
+    </div>
+
+    <div class="ornamental-divider">✧ ❀ ✧</div>
+
+</section>
+<!-- PAGE: ASSISTANCE & QUERIES -->
+
+<section class="page-section assistance-section">
+
+    <div class="ornamental-divider">✧ ❀ ✧</div>
+
+    <h2 class="assistance-title">
+        For Any Assistance<br>
+        & Queries
+    </h2>
+
+    <div class="assistance-card">
+
+        <div class="assistance-list">
+
+            <p>Mukesh - 9818478173</p>
+            <p>Rakesh - 9828987805</p>
+            <p>Sukesh - 9928389215</p>
+            <p>Samyak - 7023853150</p>
+
+        </div>
+
+    </div>
+
+    <div class="ornamental-divider">✧ ❀ ✧</div>
+
+</section>
+<!-- WEDDING DETAILS -->
+
+<section class="page-section details-section">
+
+<p class="section-small-title">WITH LOVE & BLESSINGS</p>
+
+<h2 class="script-title">Join Us in Our Celebration</h2>
+
+<div class="ornamental-divider">❀ ✧ ❀</div>
+
+<div class="event-card">
+
+<p class="event-label">THE WEDDING CEREMONY</p>
+
+<h3>Anubha & Akshay</h3>
+
+<p class="event-date">Sunday, 03 January 2027</p>
+<p class="event-time">08:15 PM onwards</p>
+
+<div class="event-divider"></div>
+
+<p class="venue-label">VENUE</p>
+
+<h4>Harika Bagh Resort</h4>
+
+<p class="venue-address">
+Ravindra Nagar - A,<br>
+Jagatpura, Jaipur,<br>
+Rajasthan - 302033
+</p>
+
+<a class="action-button"
+href="https://www.google.com/maps/search/?api=1&query=Harika+Bagh+Resort+Jagatpura+Jaipur"
+target="_blank" rel="noopener noreferrer">
+VIEW LOCATION
+</a>
+
+</div>
+</section>
+
+
+<!-- RSVP -->
+
+<section class="rsvp-section">
+
+<p class="section-small-title">YOUR PRESENCE IS OUR PRESENT</p>
+
+<h2 class="rsvp-heading">We Await Your Presence</h2>
+
+<p class="rsvp-message">
+Your blessings and good wishes will make our celebration
+even more special. We look forward to celebrating with you!
+</p>
+
+<a class="action-button"
+href="https://wa.me/919928389215?text=Congratulations%20Anubha%20and%20Akshay!%20We%20would%20love%20to%20attend."
+target="_blank" rel="noopener noreferrer">
+RSVP ON WHATSAPP
+</a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-ornament">✧ ❀ ✧</div>
+
+<h2>With Love & Blessings</h2>
+
+<p>Anubha & Akshay</p>
+
+<p class="footer-date">03 . 01 . 2027</p>
+
+<p class="footer-note">
+#Anu Found Her Akshak
+Made with love for our special celebration ♡
+</p>
+
+</footer>
+
+</main>
+
+
+<script>
+
+/* OPEN INVITATION */
+
+const openButton = document.getElementById("openInvitation");
+const invitation = document.getElementById("invitation");
+
+const music = document.getElementById("backgroundMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+openButton.addEventListener("click", () => {
+
+invitation.classList.remove("hidden");
+
+invitation.scrollIntoView({
+behavior:"smooth",
+block:"start"
+});
+
+setupScratchCard();
+
+music.play().then(() => {
+musicToggle.textContent = "♫ Pause Music";
+}).catch(() => {
+musicToggle.textContent = "♫ Play Music";
+});
+
+});
+
+
+/* MUSIC */
+
+musicToggle.addEventListener("click", () => {
+
+if(music.paused){
+
+music.play().then(() => {
+musicToggle.textContent = "♫ Pause Music";
+}).catch(() => {
+musicToggle.textContent = "♫ Play Music";
+});
+
+}else{
+
+music.pause();
+musicToggle.textContent = "♫ Play Music";
+
+}
+
+});
+
+
+/* COUNTDOWN */
+
+function updateCountdown(){
+
+const weddingDate =
+new Date("2027-01-03T20:15:00+05:30");
+
+const now = new Date();
+
+let difference = Math.max(
+0,weddingDate.getTime()-now.getTime()
+);
+
+const days = Math.floor(
+difference/(1000*60*60*24)
+);
+
+const hours = Math.floor(
+(difference/(1000*60*60))%24
+);
+
+const minutes = Math.floor(
+(difference/(1000*60))%60
+);
+
+document.getElementById("days").textContent =
+String(days).padStart(2,"0");
+
+document.getElementById("hours").textContent =
+String(hours).padStart(2,"0");
+
+document.getElementById("minutes").textContent =
+String(minutes).padStart(2,"0");
+
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+/* SCRATCH CARD */
+
+let scratchInitialized = false;
+
+function setupScratchCard(){
+
+if(scratchInitialized) return;
+
+const canvas = document.getElementById("scratchCanvas");
+const card = document.getElementById("scratchCard");
+
+if(!canvas || !card) return;
+
+const rect = card.getBoundingClientRect();
+
+if(!rect.width || !rect.height) return;
+
+const ratio = Math.max(1,window.devicePixelRatio || 1);
+
+canvas.width = Math.round(rect.width*ratio);
+canvas.height = Math.round(rect.height*ratio);
+
+const ctx = canvas.getContext("2d",{
+willReadFrequently:true
+});
+
+ctx.scale(ratio,ratio);
+
+const gradient = ctx.createLinearGradient(
+0,0,rect.width,rect.height
+);
+
+gradient.addColorStop(0,"#d7b66e");
+gradient.addColorStop(.5,"#b58a43");
+gradient.addColorStop(1,"#8f672e");
+
+ctx.fillStyle = gradient;
+ctx.fillRect(0,0,rect.width,rect.height);
+
+ctx.fillStyle = "#fffaf0";
+ctx.textAlign = "center";
+ctx.font = "bold 21px Georgia";
+
+ctx.fillText(
+"SCRATCH HERE",
+rect.width/2,
+rect.height/2
+);
+
+ctx.font = "15px Georgia";
+
+ctx.fillText(
+"✧  ✧  ✧",
+rect.width/2,
+rect.height/2+35
+);
+
+ctx.strokeStyle = "#fff0c9";
+ctx.lineWidth = 2;
+
+ctx.strokeRect(
+10,10,rect.width-20,rect.height-20
+);
+
+scratchInitialized = true;
+
+let scratching = false;
+let lastCheck = 0;
+
+function getPosition(event){
+
+const bounds = canvas.getBoundingClientRect();
+
+return {
+x:event.clientX-bounds.left,
+y:event.clientY-bounds.top
+};
+
+}
+
+function scratch(event){
+
+if(!scratching) return;
+
+const pos = getPosition(event);
+
+ctx.globalCompositeOperation = "destination-out";
+
+ctx.beginPath();
+ctx.arc(pos.x,pos.y,25,0,Math.PI*2);
+ctx.fill();
+
+const now = Date.now();
+
+if(now-lastCheck>700){
+lastCheck = now;
+checkScratchProgress(ctx,canvas);
+}
+
+}
+
+canvas.addEventListener("pointerdown",event => {
+
+scratching = true;
+canvas.setPointerCapture(event.pointerId);
+scratch(event);
+
+});
+
+canvas.addEventListener("pointermove",scratch);
+
+function stopScratch(){
+scratching = false;
+checkScratchProgress(ctx,canvas);
+}
+
+canvas.addEventListener("pointerup",stopScratch);
+canvas.addEventListener("pointercancel",stopScratch);
+canvas.addEventListener("lostpointercapture",stopScratch);
+
+}
+
+
+/* SCRATCH PROGRESS */
+
+function checkScratchProgress(ctx,canvas){
+
+if(!ctx || !canvas.width) return;
+
+const pixels = ctx.getImageData(
+0,0,canvas.width,canvas.height
+).data;
+
+let transparent = 0;
+let total = 0;
+
+for(let i=3;i<pixels.length;i+=32){
+
+total++;
+
+if(pixels[i]<50){
+transparent++;
+}
+
+}
+
+const percentage = transparent/total*100;
+
+if(percentage>45){
+
+canvas.style.transition = "opacity .5s";
+canvas.style.opacity = "0";
+canvas.style.pointerEvents = "none";
+
+setTimeout(() => {
+canvas.style.display = "none";
+},500);
+
+}
+
+}
+
+
+/* ROSE PETAL SHOWER */
+
+const petalContainer =
+document.getElementById("petal-container");
+
+const petalColors = [
+"#f7b7bd",
+"#e88c9c",
+"#d9687c",
+"#f4a4b1",
+"#fff0f0",
+"#e9a0aa"
+];
+
+function createPetal(){
+
+if(!petalContainer) return;
+
+if(petalContainer.childElementCount>35) return;
+
+const petal = document.createElement("div");
+
+petal.classList.add("petal");
+
+const sizes = ["small","medium","large"];
+
+petal.classList.add(
+sizes[Math.floor(Math.random()*sizes.length)]
+);
+
+petal.style.left = Math.random()*100+"vw";
+
+const color =
+petalColors[Math.floor(Math.random()*petalColors.length)];
+
+petal.style.background =
+`linear-gradient(135deg,${color},#f7b7bd)`;
+
+const duration = 7+Math.random()*8;
+
+petal.style.animationDuration = duration+"s";
+
+petalContainer.appendChild(petal);
+
+setTimeout(() => {
+petal.remove();
+},duration*1000);
+
+}
+
+if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+
+  setInterval(createPetal,500);
+
+  for(let i=0;i<12;i++){
+    setTimeout(createPetal,i*180);
+  }
+
+}
+
+
+</script>
+
+</body>
+</html>
